@@ -6,10 +6,11 @@
     "ios": "2.2091",
     "android": "2.2091"
   },
-  "id": "PSFH",
+  "id": "twojnick.discord-mashups",
   "name": "PSFH",
   "version": "v1.0.0",
   "developer": "TwojNick",
+  "description": "Przegladarka mashupow z Discorda w menu i przy poziomach.",
   "dependencies": {
     "geode.node-ids": ">=v1.23.3"
   }
