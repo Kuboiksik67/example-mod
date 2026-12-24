@@ -1,16 +1,15 @@
 {
-  "geode": "5.11.1",
+  "geode": "6.1.0",
   "gd": {
-    "win": "2.2081",
-    "mac": "2.2081",
-    "ios": "2.2081",
-    "android": "2.2081"
+    "win": "2.209",
+    "mac": "2.209",
+    "ios": "2.209",
+    "android": "2.209"
   },
   "id": "PSFH",
   "name": "PSFH",
   "version": "v1.0.0",
   "developer": "TwojNick",
-  "description": "Przegladarka mashupow z Discorda w menu i przy poziomach.",
   "dependencies": {
     "geode.node-ids": ">=v1.23.3"
   }
