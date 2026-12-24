@@ -21,6 +21,7 @@ class $modify(MyMenuLayer, MenuLayer) {
             menu->updateLayout();
         }
 
+    
         return true;
     }
 
